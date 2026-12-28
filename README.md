@@ -16,10 +16,27 @@ I've worked every seat: architect, engineer, developer, presales, and owner. So 
 
 The public repos here aren't weekend tutorial clones. I built them because existing tools didn't do it for me. Many of these repos are either ones I drive daily, or affects me daily.
 
-- **[Nexo](https://github.com/voltaire-toledo/Nexo)**: Local-first Bitwarden vault deduplication and merge tool. Zero telemetry, completely offline.
-- **[scripts](https://github.com/voltaire-toledo/scripts)**: A battle-tested collection of shell scripts that have survived years of engagements and clients.
-- **[Mello-Workspace](https://github.com/voltaire-toledo/Mello-Workspace)**: Windows productivity engine and my emotional support app that's designed to be taken for granted - until I'm on a stock Windows dev system for an assignment.
-- **[keymap-collection](https://github.com/voltaire-toledo/keymap-collection)**: Ergonomic keymaps tailored across MacBooks, PC laptops, 75% boards, and the Keychron B1 Pro.
+#### **[Mello-Workspace](https://github.com/voltaire-toledo/Mello-Workspace)** [🌐](https://mello.voltol.com)
+Windows productivity engine and my **emotional support app** that's designed to be taken for granted - until I'm on a stock Windows dev system for an assignment. I haven't bothered to refactor it into Rust, but there's really no need to. Maybe one day, if I ever need to digitally sign it.
+
+#### [Keymap-Collection](https://github.com/voltaire-toledo/keymap-collection) [🌐](https://keymaps.voltol.com)
+Ergonomic keymaps tailored across MacBooks, PC laptops, 75% boards, and the Keychron B1 Pro.
+
+#### [Nerdified-Fonts](https://github.com/voltaire-toledo/nerdified-fonts) [🌐](https://nerdified.voltol.com)
+I was getting tired of tiny glyphs on some fonts, which does mess up any ANSI and ASCII diagrams, so I decided to patch the monotype fonts I wanted to use. The site also allows you to preview a patched font through examples and compare it with another nerd font.
+
+#### **[scripts](https://github.com/voltaire-toledo/scripts)**
+A battle-tested collection of shell scripts that have survived years of engagements and clients.
+
+#### **Dotfiles**
+A framework will be posted soon. But it's my multi-platform dotfiles that actually doesn't use chez-moi any more. It's actually driven by Taskfiles, supports Linux, macOS and Windows, and unlike all the other dotfiles tools out there, it even installs all apps and toolchains on various environments (clients too) on a per-user level. So I can still get most of my tools without needing administrative permissions. No, it's also not Ansible driven.
+
+#### **HomeLab**
+Another repo that I will have to generalize for public usage. But it's an IaC-driven provisioning system for my homelab which started with a NUC and extends into Cloudflare, Microsoft Azure, GCP and OCI with Microsoft Entra as the IDP.
+
+**[Nexo](https://github.com/voltaire-toledo/Nexo)**: Local-first Bitwarden vault deduplication and merge tool. Zero telemetry, completely offline.
+
+---
 
 I have a blog too! It's at [perpetually_under_construction]
 <!--
