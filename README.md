@@ -5,7 +5,7 @@
 
 | Need | Get |
 |---|---|
-| **Cloud assessment** | A clear picture of risk, cost, and gaps, with a prioritized plan |
+| **Cloud assessments** | A clear picture of risk, cost, and gaps, with a prioritized plan |
 | **Azure landing zones** | A foundation your teams can build on without rework |
 | **Well-Architected review** | Findings tied to reliability, security, cost, and ops |
 | **Modernization design** | A path from legacy workloads to something maintainable |
